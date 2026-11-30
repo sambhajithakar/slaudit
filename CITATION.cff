@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use slaudit, please cite the archived release."
+title: "slaudit: audit cards for synthetic-lethality prediction benchmarks"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/sambhajithakar/slaudit"
+authors:
+  - family-names: Thakar
+    given-names: Sambhaji Balaso
+    orcid: "https://orcid.org/0000-0002-0423-2015"
+    affiliation: "Aditya BioNova Analytics, Kolhapur, India"
+  - family-names: Ghorpade
+    given-names: Pradnya Namdev
+    orcid: "https://orcid.org/0000-0001-6593-825X"
+    affiliation: "Aditya BioNova Analytics, Kolhapur, India"

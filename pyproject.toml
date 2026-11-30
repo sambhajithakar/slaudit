@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slaudit"
+version = "1.0.0"
+description = "Audit cards for synthetic-lethality prediction benchmarks: popularity floor, leakage classes, degree-preserving re-evaluation, context-held-out splits and the resolution limit of screen collections"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.22", "pandas>=1.4", "scipy>=1.8", "scikit-learn>=1.0"]
+
+[project.scripts]
+slaudit = "slaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

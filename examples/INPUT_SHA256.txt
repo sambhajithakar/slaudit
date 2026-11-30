@@ -1,0 +1,5 @@
+# KG4SL repository, commit be3626a6970479affb95fdf6b1d84a6244e52637
+ffe48fdb542ed42bb9e04f8bd65b4f26a8dd5abbf35fe57c741a1e830dc709d4  data/sl_data
+3e0d53c626e60bd14dd517dd8d7dd558235312d96046a71d6e4d945a760baa45  results/test_data_mapping_final_1.csv
+# SLKB rawSL export (table cdko_original_sl_results), retrieved 2026-10-28
+6c89f87e3e91913b7df676630d57b72401c14d780313f49b21f88d4c263bf68a  SLKB_original_scores.csv
