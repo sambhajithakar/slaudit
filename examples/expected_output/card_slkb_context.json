@@ -1,0 +1,77 @@
+{
+ "slaudit_version": "1.0.0",
+ "seed": 20261129,
+ "n_train": 276708,
+ "n_test": 3775,
+ "self_pairs_dropped": 0,
+ "popularity": {
+  "n_test": 3775,
+  "n_test_positive": 108,
+  "popularity_auroc": 0.6568582149097557,
+  "popularity_auroc_ci95": [
+   0.6020119397497544,
+   0.7082691645453103
+  ],
+  "popularity_aupr": 0.05079220827455272,
+  "popularity_aupr_ci95": [
+   0.03864802073328028,
+   0.07027595630159204
+  ],
+  "label_frequency_auroc": 0.5188972719651749,
+  "label_frequency_aupr": 0.028754099338111502
+ },
+ "leakage": {
+  "n_test": 3775,
+  "classes": {
+   "C1": {
+    "n": 1962,
+    "share": 0.5197350993377483,
+    "n_positive": 67,
+    "popularity_auroc": 0.6818847713936912
+   },
+   "C2": {
+    "n": 1540,
+    "share": 0.40794701986754967,
+    "n_positive": 38,
+    "popularity_auroc": 0.5830296446842806
+   },
+   "C3": {
+    "n": 273,
+    "share": 0.07231788079470199,
+    "n_positive": 3,
+    "popularity_auroc": 0.5
+   }
+  },
+  "test_pairs_in_train": 86,
+  "test_positive_pairs_in_train": 5,
+  "share_test_pairs_in_train": 0.022781456953642386
+ },
+ "degree_preserving": {
+  "n_positive": 102,
+  "n_negative": 98,
+  "unpaired_stubs": 8,
+  "popularity_auroc": 0.5106542617046819,
+  "popularity_aupr": 0.5311002327086498,
+  "note": "Score these negatives with the model (slaudit negatives) to obtain its degree-preserving AUROC"
+ },
+ "resolution": {
+  "n_contexts": 33,
+  "n_studies": 11,
+  "n_cell_models": 22,
+  "G": 3,
+  "min_one_sided_p": 0.125,
+  "min_two_sided_p": 0.25,
+  "alpha": 0.05,
+  "G_needed_one_sided": 5,
+  "G_needed_two_sided": 6,
+  "can_reject_two_sided": false,
+  "can_reject_one_sided": false
+ },
+ "flags": {
+  "popularity": "INFO: popularity reference AUROC 0.657 (no model score given)",
+  "transductive": "OK: 52% of test pairs have both genes seen in training (C1)",
+  "pair_overlap": "WARN: 2.3% of test pairs carry a training label",
+  "degree_preserving": "INFO: popularity AUROC with degree-preserving negatives 0.511; report the model on the same negatives",
+  "resolution": "FAIL: G = 3 independent components; smallest attainable two-sided p = 0.25 (needs G >= 6 for alpha = 0.05)"
+ }
+}

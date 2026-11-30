@@ -1,0 +1,63 @@
+{
+ "slaudit_version": "1.0.0",
+ "seed": 20261129,
+ "n_train": 29204,
+ "n_test": 14561,
+ "self_pairs_dropped": 5,
+ "popularity": {
+  "n_test": 14561,
+  "n_test_positive": 7403,
+  "popularity_auroc": 0.9276556663536681,
+  "popularity_auroc_ci95": [
+   0.9230647233263353,
+   0.9321768641040579
+  ],
+  "popularity_aupr": 0.9453694719495864,
+  "popularity_aupr_ci95": [
+   0.9415538365879522,
+   0.9491967104852987
+  ],
+  "reported_model_auroc": 0.947,
+  "popularity_explained_share_of_reported": 0.9567240858023897
+ },
+ "leakage": {
+  "n_test": 14561,
+  "classes": {
+   "C1": {
+    "n": 12512,
+    "share": 0.8592816427443171,
+    "n_positive": 6484,
+    "popularity_auroc": 0.9491294379058532
+   },
+   "C2": {
+    "n": 1972,
+    "share": 0.13543025891078908,
+    "n_positive": 893,
+    "popularity_auroc": 0.8789633510352894
+   },
+   "C3": {
+    "n": 77,
+    "share": 0.0052880983448938945,
+    "n_positive": 26,
+    "popularity_auroc": 0.5
+   }
+  },
+  "test_pairs_in_train": 0,
+  "test_positive_pairs_in_train": 0,
+  "share_test_pairs_in_train": 0.0
+ },
+ "degree_preserving": {
+  "n_positive": 7403,
+  "n_negative": 7169,
+  "unpaired_stubs": 468,
+  "popularity_auroc": 0.5490490701641071,
+  "popularity_aupr": 0.5015266762995894,
+  "note": "Score these negatives with the model (slaudit negatives) to obtain its degree-preserving AUROC"
+ },
+ "flags": {
+  "popularity": "WARN: gene popularity explains 96% of the model's margin over chance",
+  "transductive": "OK: 86% of test pairs have both genes seen in training (C1)",
+  "pair_overlap": "OK: 0.0% of test pairs carry a training label",
+  "degree_preserving": "INFO: popularity AUROC with degree-preserving negatives 0.549; report the model on the same negatives"
+ }
+}

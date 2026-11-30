@@ -1,0 +1,34 @@
+{
+ "slkb_leave_one_study_out_median_auroc": 0.5857511283043197,
+ "slkb_leave_one_study_out_median_label_frequency_auroc": 0.5375544163134379,
+ "resolution_all": {
+  "n_contexts": 33,
+  "n_studies": 11,
+  "n_cell_models": 22,
+  "G": 3,
+  "min_one_sided_p": 0.125,
+  "min_two_sided_p": 0.25,
+  "alpha": 0.05,
+  "G_needed_one_sided": 5,
+  "G_needed_two_sided": 6,
+  "can_reject_two_sided": false,
+  "can_reject_one_sided": false,
+  "G_with_added_screens": 3,
+  "added_screens": 27
+ },
+ "resolution_eligible": {
+  "n_contexts": 11,
+  "n_studies": 7,
+  "n_cell_models": 8,
+  "G": 5,
+  "min_one_sided_p": 0.03125,
+  "min_two_sided_p": 0.0625,
+  "alpha": 0.05,
+  "G_needed_one_sided": 5,
+  "G_needed_two_sided": 6,
+  "can_reject_two_sided": false,
+  "can_reject_one_sided": true,
+  "G_with_added_screens": 5,
+  "added_screens": 27
+ }
+}

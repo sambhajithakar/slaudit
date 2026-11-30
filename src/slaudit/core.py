@@ -34,8 +34,10 @@ def load_benchmark(path_or_df) -> pd.DataFrame:
     self_pairs = int((d.gene_a == d.gene_b).sum())
     if self_pairs:  # a gene cannot be synthetic lethal with itself; such rows are dropped and counted
         d = d[d.gene_a != d.gene_b].copy()
-    lo = d[["gene_a", "gene_b"]].min(axis=1)
-    hi = d[["gene_a", "gene_b"]].max(axis=1)
+    a, b = d["gene_a"].to_numpy(), d["gene_b"].to_numpy()
+    swap = a > b
+    lo = pd.Series(np.where(swap, b, a), index=d.index)
+    hi = pd.Series(np.where(swap, a, b), index=d.index)
     d["g1"], d["g2"] = lo, hi
     d["pair"] = lo + "|" + hi
     d["label"] = d["label"].astype(int)
