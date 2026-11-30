@@ -1,5 +1,7 @@
 # slaudit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24684064.svg)](https://doi.org/10.5281/zenodo.24684064)
+
 **Audit cards for synthetic-lethality (SL) prediction benchmarks.**
 
 Published SL predictors report AUROC values near 0.95, but the usual benchmarks let a model score well
@@ -77,7 +79,7 @@ pip install pytest && pytest -q
 
 ## Citation
 
-See `CITATION.cff`. Please cite the archived release (Zenodo DOI on the release page).
+See `CITATION.cff`. Version 1.0.0 is archived at Zenodo, doi:10.5281/zenodo.24684065 (all versions: doi:10.5281/zenodo.24684064).
 
 ## License
 
