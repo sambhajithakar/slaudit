@@ -1,0 +1,40 @@
+{
+ "n_patients": 920,
+ "n_sites": 4,
+ "K": 117,
+ "baseline_auroc": {
+  "cleveland": 0.7114,
+  "hungarian": 0.6814,
+  "switzerland": 0.5011,
+  "va": 0.6132
+ },
+ "selected_config": [
+  "all13|et_200_d5|mean"
+ ],
+ "naive_gain": 0.1853,
+ "selection_level": 0.0349,
+ "sase_t": 0.1503,
+ "sase_t_certified": true,
+ "sase_t_ci": [
+  0.0675,
+  0.2055
+ ],
+ "sase_p": 0.1503,
+ "sase_p_ci": [
+  0.0675,
+  0.2055
+ ],
+ "nested_mean": 0.154,
+ "nested_se": 0.0284,
+ "per_site_gain_selected": {
+  "cleveland": 0.1586,
+  "hungarian": 0.2213,
+  "switzerland": 0.2293,
+  "va": 0.1318
+ },
+ "sites_improved": "4/4",
+ "sign_test_floor": 0.0625,
+ "inflation_slope_per_doubling": 0.005,
+ "inflation_at_K1": 0.0158,
+ "inflation_at_Kmax": 0.0394
+}

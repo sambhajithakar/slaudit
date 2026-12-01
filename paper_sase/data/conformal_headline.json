@@ -1,0 +1,29 @@
+{
+ "pooled (observation-exchangeable)": {
+  "frac_within": 0.75,
+  "ci": [
+   0.375,
+   1.0
+  ],
+  "mean_fnr": 0.15938115548641674,
+  "mean_shortlist": 0.7599753367296932
+ },
+ "cluster-conservative (min over studies)": {
+  "frac_within": 0.875,
+  "ci": [
+   0.625,
+   1.0
+  ],
+  "mean_fnr": 0.0834048379694467,
+  "mean_shortlist": 0.8737722798089166
+ },
+ "cluster-adjusted (mean - 1.96 SD)": {
+  "frac_within": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "mean_fnr": 0.02451902703618951,
+  "mean_shortlist": 0.9815370374654371
+ }
+}

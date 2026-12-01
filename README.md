@@ -19,6 +19,10 @@ each of these in one command, before or after a model is trained, and writes a s
 | splits | random, pair-disjoint, CV2, CV3 and context (study)-held-out assignments | reproducible inductive splits |
 | resolution limit | independent components G of the study x cell-model graph; smallest attainable one- and two-sided p; G needed for a given alpha; effect of planned screens | tells you whether a screen collection can support a significance claim at all |
 
+## Paper code: selection-aware shrinkage estimator (v1.1.0)
+
+The folder [`paper_sase/`](paper_sase/) holds the analysis code and derived data for the manuscript *Machine-learning model selection when the sampling unit is the experiment: a selection-aware shrinkage estimator, with an application to synthetic-lethality prediction in cancer*. The SASE-T and SASE-P estimators are in `paper_sase/code/sase2.py`. See `paper_sase/README.md` for the full contents.
+
 ## Install
 
 ```bash

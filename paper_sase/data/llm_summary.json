@@ -1,0 +1,37 @@
+{
+ "n": 320,
+ "studies": 8,
+ "positives": 160,
+ "llm_minus_popularity": {
+  "mean": 0.004843749999999952,
+  "ci": [
+   -0.07578125,
+   0.08328124999999989
+  ],
+  "improved": "5/8"
+ },
+ "llm_minus_model": {
+  "mean": -0.04234375000000004,
+  "ci": [
+   -0.10625000000000007,
+   0.03249999999999993
+  ],
+  "improved": "2/8"
+ },
+ "model_minus_popularity": {
+  "mean": 0.04718749999999999,
+  "ci": [
+   -0.03328125,
+   0.12906249999999997
+  ],
+  "improved": "6/8"
+ },
+ "mean_auroc": {
+  "llm": 0.5557812499999999,
+  "popularity": 0.5509375,
+  "model": 0.598125
+ },
+ "llm_pop_spearman_pooled": -0.24391839617107325,
+ "llm_pop_spearman_per_study_mean": 0.251165661563263,
+ "llm_residualised_on_popularity_auroc": 0.5575
+}

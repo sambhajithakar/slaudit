@@ -1,0 +1,87 @@
+{
+ "top_fraction_pairs": 2571,
+ "terms_tested": 400,
+ "significant_bonferroni": 390,
+ "top_terms": [
+  {
+   "term": "cellular macromolecule catabolic process",
+   "pairs_in_top": 746,
+   "pairs_overall": 6100,
+   "odds_ratio": 17.61348063923529,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "mRNA metabolic process",
+   "pairs_in_top": 585,
+   "pairs_overall": 6061,
+   "odds_ratio": 12.403122993165452,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "symbiont process",
+   "pairs_in_top": 553,
+   "pairs_overall": 3321,
+   "odds_ratio": 23.09545699971929,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "interspecies interaction between organisms",
+   "pairs_in_top": 553,
+   "pairs_overall": 3426,
+   "odds_ratio": 22.241368408307135,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "viral process",
+   "pairs_in_top": 543,
+   "pairs_overall": 2877,
+   "odds_ratio": 26.811857643378307,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "Regulation of expression of SLITs and ROBOs",
+   "pairs_in_top": 528,
+   "pairs_overall": 973,
+   "odds_ratio": 136.83507069907108,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "regulation of cell cycle process",
+   "pairs_in_top": 499,
+   "pairs_overall": 4056,
+   "odds_ratio": 15.741433635129166,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "protein localization to organelle",
+   "pairs_in_top": 427,
+   "pairs_overall": 2407,
+   "odds_ratio": 23.544587196592794,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "nucleobase-containing compound catabolic process",
+   "pairs_in_top": 418,
+   "pairs_overall": 2778,
+   "odds_ratio": 19.225064750013775,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  },
+  {
+   "term": "regulation of mitotic cell cycle",
+   "pairs_in_top": 426,
+   "pairs_overall": 3254,
+   "odds_ratio": 16.378716333171777,
+   "p": 0.0,
+   "p_bonferroni": 0.0
+  }
+ ]
+}

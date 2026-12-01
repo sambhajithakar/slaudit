@@ -1,0 +1,30 @@
+{
+ "377 rules (AUROC)": {
+  "family": 377,
+  "naive": 0.056,
+  "selection_level": 0.0411,
+  "sase_p": 0.0149,
+  "ci": [
+   -0.0568,
+   0.0558
+  ],
+  "certified": false,
+  "sase_t": 0.0148,
+  "nested": 0.0157,
+  "nested_se": 0.0382
+ },
+ "1,885 configurations (rules x metrics)": {
+  "family": 1885,
+  "naive": 0.056,
+  "selection_level": 0.0361,
+  "sase_p": 0.0199,
+  "ci": [
+   -0.0723,
+   0.0723
+  ],
+  "certified": false,
+  "sase_t": 0.0,
+  "nested": 0.0157,
+  "nested_se": 0.0382
+ }
+}
