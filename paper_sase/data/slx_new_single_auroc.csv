@@ -1,0 +1,12 @@
+feature,median,mean
+pop_sum,0.5834,0.5576
+expr_min,0.5803,0.5756
+expr_both_on,0.5547,0.5527
+expr_max,0.5532,0.5705
+paralog_family_size,0.5131,0.5308
+dep_corr_lineage,0.5028,0.5093
+hgnc_family_min_size,0.5012,0.5007
+slx_cov,0.5002,0.5011
+paralog_proxy,0.4956,0.5119
+hgnc_cov,0.4936,0.497
+hgnc_family_shared,0.4931,0.4986

@@ -1,11 +1,28 @@
 {
   "title": "slaudit: audit cards for synthetic-lethality prediction benchmarks",
   "upload_type": "software",
-  "description": "Open-source command-line tool and Python package that audits synthetic-lethality prediction benchmarks: parameter-free gene-popularity and label-frequency references with the share of a model's margin they explain, leakage classes of test pairs, degree-preserving negatives, inductive and context-held-out splits, and the resolution limit (independent study-by-cell-model components and attainable p-values) of screen collections.",
+  "description": "Open-source command-line tool and Python package that audits synthetic-lethality prediction benchmarks: parameter-free gene-popularity and label-frequency references with the share of a model's margin they explain, leakage classes of test pairs, degree-preserving negatives, inductive and context-held-out splits, and the resolution limit (independent study-by-cell-model components and attainable p-values) of screen collections. Version 1.1.0 adds, in paper_sase/, the code and derived data for the selection-aware shrinkage estimator (SASE-T and SASE-P) and the analyses of the manuscript 'Machine-learning model selection when the sampling unit is the experiment'.",
   "license": "MIT",
-  "keywords": ["synthetic lethality", "machine learning", "benchmark", "data leakage", "CRISPR screens"],
+  "keywords": [
+    "synthetic lethality",
+    "machine learning",
+    "benchmark",
+    "data leakage",
+    "CRISPR screens",
+    "model selection",
+    "winner's curse",
+    "cluster bootstrap"
+  ],
   "creators": [
-    {"name": "Thakar, Sambhaji Balaso", "affiliation": "Aditya BioNova Analytics", "orcid": "0000-0002-0423-2015"},
-    {"name": "Ghorpade, Pradnya Namdev", "affiliation": "Aditya BioNova Analytics", "orcid": "0000-0001-6593-825X"}
+    {
+      "name": "Thakar, Sambhaji Balaso",
+      "affiliation": "Aditya BioNova Analytics",
+      "orcid": "0000-0002-0423-2015"
+    },
+    {
+      "name": "Ghorpade, Pradnya Namdev",
+      "affiliation": "Aditya BioNova Analytics",
+      "orcid": "0000-0001-6593-825X"
+    }
   ]
 }

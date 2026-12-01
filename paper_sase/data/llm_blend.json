@@ -1,0 +1,50 @@
+{
+ "llm": {
+  "mean_auroc": 0.5557812499999999,
+  "gain_over_popularity": 0.004843749999999952,
+  "ci": [
+   -0.07578125,
+   0.08328124999999989
+  ],
+  "improved": "5/8"
+ },
+ "model": {
+  "mean_auroc": 0.598125,
+  "gain_over_popularity": 0.04718749999999999,
+  "ci": [
+   -0.03344140624999999,
+   0.12734374999999995
+  ],
+  "improved": "6/8"
+ },
+ "llm+popularity": {
+  "mean_auroc": 0.57859375,
+  "gain_over_popularity": 0.027656250000000014,
+  "ci": [
+   -0.016093749999999983,
+   0.07859375
+  ],
+  "improved": "4/8"
+ },
+ "llm+model": {
+  "mean_auroc": 0.586875,
+  "gain_over_popularity": 0.03593749999999999,
+  "ci": [
+   -0.04656249999999999,
+   0.12171874999999995
+  ],
+  "improved": "5/8"
+ },
+ "llm+model+popularity": {
+  "mean_auroc": 0.5940625,
+  "gain_over_popularity": 0.043125000000000004,
+  "ci": [
+   -0.01672265624999997,
+   0.10766015624999992
+  ],
+  "improved": "5/8"
+ },
+ "popularity": {
+  "mean_auroc": 0.5509375
+ }
+}

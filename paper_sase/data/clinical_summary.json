@@ -1,0 +1,17 @@
+{
+ "genes_clinically_bound": 1160,
+ "genes_any_compound": 2306,
+ "rows_actionable": 52914,
+ "rows_total": 238625,
+ "mean_pop_all": 0.5576319642439496,
+ "mean_slx_all": 0.6039903257458249,
+ "mean_pop_actionable": 0.5219713488059814,
+ "mean_slx_actionable": 0.5712807438981979,
+ "mean_gain_actionable": 0.04930939509221653,
+ "improved_actionable": "4/8",
+ "precision_at_20": {
+  "slx_prec": 0.3738,
+  "pop_prec": 0.1333,
+  "rate": 0.1398
+ }
+}

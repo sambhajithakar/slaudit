@@ -1,0 +1,10 @@
+paper,pmcid,doi,metrics,variants_reported,baselines,screen_validation,overlap_removed,configurations_lower_bound,implied_inflation_auroc
+KG4SL (Wang 2021),PMC8336442,10.1093/bioinformatics/btab271,3,1,10,none,n/a,6,0.056
+SLGNN (Zhu 2023),PMC9907046,10.1093/bioinformatics/btad015,3,3,5,none,n/a,12,0.065
+KR4SL (Zhang 2023),PMC10311291,10.1093/bioinformatics/btad261,5,8,8,none,n/a,45,0.081
+MPASL (Hao 2024),PMC11148462,10.3389/fphar.2024.1398231,2,5,6,none,n/a,12,0.065
+MVGCN-iSL (Fan 2022),PMC9868610,10.3389/fgene.2022.1103092,4,1,5,Horlbeck screens used as the data source,"yes, BioGRID pairs overlapping Horlbeck removed",8,0.06
+MLEC-iSL (Fan 2024),PMC11361842,10.1093/bib/bbae425,3,9,5,Horlbeck screens used as the data source,"yes, BioGRID pairs present in Horlbeck removed",30,0.076
+SLWise (Zhang 2023),PMC10618116,10.1016/j.csbj.2023.10.011,3,4,1,none,n/a,15,0.068
+DGIB4SL (Zhu 2025),PMC11975366,10.1093/bib/bbaf142,8,4,10,none,n/a,40,0.08
+SL benchmark (Feng 2024),PMC11491473,10.1038/s41467-024-52900-7,4,12,12,Horlbeck K562 as independent test,not reported,52,0.083

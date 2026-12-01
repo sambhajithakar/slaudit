@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "slaudit"
-version = "1.0.0"
+version = "1.1.0"
 description = "Audit cards for synthetic-lethality prediction benchmarks: popularity floor, leakage classes, degree-preserving re-evaluation, context-held-out splits and the resolution limit of screen collections"
 readme = "README.md"
 requires-python = ">=3.9"
