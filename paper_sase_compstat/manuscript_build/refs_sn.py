@@ -53,4 +53,5 @@ R = {
  'corani2017': ('Corani et al. 2017', 'Corani G, Benavoli A, Demšar J, Mangili F, Zaffalon M (2017) Statistical comparison of classifiers through Bayesian hierarchical modelling. Mach Learn 106:1817–1837. https://doi.org/10.1007/s10994-017-5641-9'),
  'benavoli2017': ('Benavoli et al. 2017', 'Benavoli A, Corani G, Demšar J, Zaffalon M (2017) Time for a change: a tutorial for comparing multiple classifiers through Bayesian analysis. J Mach Learn Res 18(77):1–36'),
  'riley2016': ('Riley et al. 2016', 'Riley RD, Ensor J, Snell KIE, Debray TPA, Altman DG, Moons KGM, Collins GS (2016) External validation of clinical prediction models using big datasets from e-health records or IPD meta-analysis: opportunities and challenges. BMJ 353:i3140. https://doi.org/10.1136/bmj.i3140'),
+    'berk2013': ('Berk et al. 2013', 'Berk R, Brown L, Buja A, Zhang K, Zhao L (2013) Valid post-selection inference. Ann Stat 41:802–837. https://doi.org/10.1214/12-AOS1077'),
 }

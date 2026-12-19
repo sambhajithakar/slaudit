@@ -114,6 +114,8 @@ def estimates(D, seed):
     star_c = th[:, None] + Z2
     bias_c = star_c.max(0) - th[star_c.argmax(0)]
     o['ss_cc'] = naive - float(bias_c.mean()); o['lo_ss_cc'] = naive - float(np.quantile(bias_c, 1 - ALPHA))
+    # simple baselines: positive-part naive report, and James-Stein shrinkage of the row means read at the winner
+    o['naive_pos'] = max(0.0, naive); o['js_sel'] = float(th[k])
     o['sase_p_bias_mean'] = float(bias.mean()); o['js_factor'] = float(0 if K < 4 else max(0.0, 1.0 - (K - 3) * float(var_cc.mean()) / max(((m - m.mean()) ** 2).sum(), 1e-300)))
     return o
 
@@ -125,6 +127,24 @@ def sim_cell(args):
     for r in range(reps):
         D = theta[:, None] + rs.randn(1, G) * .12 * np.sqrt(.5) + rs.randn(K, G) * .12 * np.sqrt(.5)
         o = estimates(D, rs.randint(1 << 30)); o.update(target=float(theta[o['khat']]), G0=G, K0=K, delta=delta)
+        rows.append(o)
+    return rows
+
+
+def sim2_cell(args):
+    """Additional effect patterns: 'neg' all configurations 0.03 below the reference; 'dense' effects drawn
+    N(0, 0.03^2) for every configuration; 'mixed' 5% of configurations +0.08 and 20% -0.08."""
+    G, K, pat, reps, seed = args
+    rs = np.random.RandomState(seed); rows = []
+    for r in range(reps):
+        if pat == 'neg':
+            theta = np.full(K, -0.03)
+        elif pat == 'dense':
+            theta = rs.randn(K) * 0.03
+        else:
+            theta = np.zeros(K); n1 = max(1, int(K * .05)); n2 = max(1, int(K * .20)); theta[:n1] = 0.08; theta[n1:n1 + n2] = -0.08
+        D = theta[:, None] + rs.randn(1, G) * .12 * np.sqrt(.5) + rs.randn(K, G) * .12 * np.sqrt(.5)
+        o = estimates(D, rs.randint(1 << 30)); o.update(target=float(theta[o['khat']]), G0=G, K0=K, pattern=pat)
         rows.append(o)
     return rows
 
@@ -154,6 +174,13 @@ if __name__ == '__main__':
                 for delta in (0.0, 0.08):
                     s += 1; jobs.append((G, K, delta, reps, s))
         fn = sim_cell
+    elif mode == 'sim2':
+        reps = int(sys.argv[3]) if len(sys.argv) > 3 else 300; s = 3000
+        for pat in ('neg', 'dense', 'mixed'):
+            for G in (4, 6, 8, 20):
+                for K in (32, 377):
+                    s += 1; jobs.append((G, K, pat, reps, s))
+        fn = sim2_cell
     else:
         d = sys.argv[3]; s = 5000
         for metric, pre in (('accuracy_split1', 'half_'), ('accuracy_split2', 's2_half_'), ('auroc', 'auc_half_')):

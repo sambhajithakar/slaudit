@@ -35,7 +35,7 @@ def cite(m):
     for k in keys:
         if k not in CITED: CITED.append(k)
     if textual:
-        return '(' + R[keys[0]][0].rsplit(' ', 1)[1] + ')'
+        return '(' + ', '.join(R[k][0].rsplit(' ', 1)[1] for k in keys) + ')'
     return '(' + '; '.join(R[k][0] for k in keys) + ')'
 
 
@@ -171,7 +171,7 @@ TABCAP = {
  2: ('Table 2 Root-mean-square error of nine estimators under the null in the simulation study, *K* = 377 configurations', 'The lowest value in each row is in bold. TT2009, Tibshirani and Tibshirani (2009); Indep., the ranked-winner bootstrap with independent normal errors and marginal variances (Section 3.3). 300 replicates per row; the corresponding results for *K* = 32 are in Online Resource 1, Table S1'),
  3: ('Table 3 Percentage of replicates in which a gain was certified (one-sided 95% lower bound above zero), *K* = 377', 'Columns 2–6: no true gain (false certification; nominal 5%, Monte Carlo standard error about 1.3 points). Columns 7–11: 18 of the 377 configurations carry a true gain Δ = 0.08; size-adjusted power, counting only certifications of a gain-carrying configuration after each lower bound is shifted to a 5% false-certification rate in the matching null setting. Indep., independence-based bootstrap with marginal variances; Indep. (c), with variances computed after removing the experiment effect. SASE-P gives almost the same decisions as SASE-T (Online Resource 1)'),
  4: ('Table 4 Root-mean-square error against held-out data sets on the LCDB 1.0 benchmark', 'Gains are relative to logistic regression; the selected learner is scored on the data sets of the same half that were not used for selection, and the sampling variance of that proxy is subtracted. 150 replicates from each half per row. The lowest value in each row is in bold. Acc. 1 and Acc. 2, accuracy on two independent random halvings; *K*, learners. The last column is the RMSE of SASE-T divided by that of the naive report. Replicates within a half share data sets, so differences are descriptive'),
- 5: ('Table 5 Six of the nine estimators on ten real multi-site tasks (estimate, with the one-sided 95% lower bound in parentheses)', 'An asterisk marks a certified gain (lower bound above zero). *K*, configurations; *G*, experiments (institutions or screen studies); Improved, experiments on which the selected configuration beat the reference. SL, synthetic lethality; GNN, graph neural network. Resamples: 20,000 for SASE, 5,000 for BBC-CV'),
+ 5: ('Table 5 Six of the nine estimators on ten real multi-site tasks (estimate, with the approximate one-sided 95% lower bound in parentheses)', 'An asterisk marks a certified gain (lower bound above zero). *K*, configurations; *G*, experiments (institutions or screen studies); Improved, experiments on which the selected configuration beat the reference. SL, synthetic lethality; GNN, graph neural network. Bounds within 0.01 of zero are given to four decimals. Resamples: 20,000 for SASE, 5,000 for BBC-CV'),
 }
 
 
@@ -222,7 +222,7 @@ def author_block(d):
         if i < len(AUTHORS) - 1: p.add_run(' · ')
     p = d.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     q = p.add_run('1'); q.font.superscript = True; r = p.add_run(' ' + AFF); r.italic = True; r.font.size = Pt(11)
-    para(d, '*' + CORR.replace('Corresponding', 'Corresponding'), align=WD_ALIGN_PARAGRAPH.LEFT, size=11, after=2)
+    para(d, '\u2217' + CORR, align=WD_ALIGN_PARAGRAPH.LEFT, size=11, after=2)
     para(d, ORCID, align=WD_ALIGN_PARAGRAPH.LEFT, size=11, after=12)
 
 

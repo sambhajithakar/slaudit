@@ -61,7 +61,8 @@ def real_table(D):
              'slgnn': 'SL, three GNNs', 'breast': 'Breast', 'colorectal': 'Colorectal', 'headneck': 'Head and neck', 'heart': 'Heart disease'}
     R = R.sort_values('G', ascending=False)
     def cell(r, e, lo):
-        s = f"{r[e]:+.3f} ({r[lo]:+.3f})".replace("-", "−")
+        lb = f"{r[lo]:+.4f}" if abs(r[lo]) < 0.01 else f"{r[lo]:+.3f}"   # small bounds need four decimals
+        s = f"{r[e]:+.3f} ({lb})".replace("-", "−")
         return s + ('*' if r[lo] > 0 else '')
     rows = []
     for _, r in R.iterrows():
