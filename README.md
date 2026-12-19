@@ -23,6 +23,8 @@ each of these in one command, before or after a model is trained, and writes a s
 
 The folder [`paper_sase/`](paper_sase/) holds the analysis code and derived data for the manuscript *Machine-learning model selection when the sampling unit is the experiment: a selection-aware shrinkage estimator, with an application to synthetic-lethality prediction in cancer*. The SASE-T and SASE-P estimators are in `paper_sase/code/sase2.py`. See `paper_sase/README.md` for the full contents.
 
+The folder [`paper_sase_compstat/`](paper_sase_compstat/) (added in v1.2.0) holds the code and data for *SASE: A Selection-Aware Shrinkage Estimator for Model-Selection Bias When Machine-Learning Configurations Are Compared on Few Experiments*. The stand-alone estimator is `paper_sase_compstat/code/sase_cli.py`; `paper_sase_compstat/README.md` lists how to reproduce every table and figure.
+
 ## Install
 
 ```bash
