@@ -1,0 +1,30 @@
+Clean-environment reproducibility check, 19 December 2026
+
+Environment: a fresh Python virtual environment (venv) with the then-current releases from PyPI:
+Python 3.13.18, numpy 2.5.5, pandas 3.1.2, scipy 1.18.1, matplotlib 3.11.2, Pillow 13.0.0.
+(The archived results were produced with numpy 2.5.3 and pandas 3.0.5.)
+A copy of this archive was used. Every command in README.md was run, and each output was compared
+with the archived file in data/:
+
+sim_compare.csv: rows 6000, same columns True, max abs difference 0
+sim_effect_patterns.csv: rows 7200, same columns True, max abs difference 0
+lcdb_compare.csv: rows 7500, same columns True, max abs difference 0
+robustness_null.csv: rows 8000, same columns False, max abs difference 0
+real_tasks_full.csv: rows 10, same columns True, max abs difference 2.22045e-16
+real_split_pancancer.csv: rows 1500, same columns True, max abs difference 0.000147128
+sase_theory_growth.csv: max abs difference 0
+Fig1.tif: pixel-identical True
+Fig2.tif: pixel-identical True
+Fig3.tif: pixel-identical True
+Fig4.tif: pixel-identical True
+Fig5.tif: pixel-identical True
+
+Notes
+- robustness_null.csv: the regenerated file also has the two baseline columns naive_pos and js_sel.
+  Every column present in both files is identical. The archived file now includes the baseline columns.
+- real_split_pancancer.csv: 15 of 1,500 BBC-CV values and 32 of 1,500 m-out-of-N values differ by at most
+  0.00015 AUROC under the newer numpy/pandas. With the analysis versions the file reproduces exactly.
+  Fig. 5b is pixel-identical in both environments.
+- code/sase_cli.py (stand-alone tool, chunked resampling) on gains_pan-cancer.csv gave SASE-T +0.0872
+  with lower bound +0.0537, as in Table 5. Its SASE-P bound (+0.0735) differs from Table 5 (+0.0740)
+  only through its own random-number stream.

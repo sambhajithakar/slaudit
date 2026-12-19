@@ -1,7 +1,7 @@
 {
   "title": "slaudit: audit cards for synthetic-lethality prediction benchmarks",
   "upload_type": "software",
-  "description": "Open-source command-line tool and Python package that audits synthetic-lethality prediction benchmarks: parameter-free gene-popularity and label-frequency references with the share of a model's margin they explain, leakage classes of test pairs, degree-preserving negatives, inductive and context-held-out splits, and the resolution limit (independent study-by-cell-model components and attainable p-values) of screen collections. Version 1.1.0 adds, in paper_sase/, the code and derived data for the selection-aware shrinkage estimator (SASE-T and SASE-P) and the analyses of the manuscript 'Machine-learning model selection when the sampling unit is the experiment'.",
+  "description": "Open-source command-line tool and Python package that audits synthetic-lethality prediction benchmarks: parameter-free gene-popularity and label-frequency references with the share of a model's margin they explain, leakage classes of test pairs, degree-preserving negatives, inductive and context-held-out splits, and the resolution limit (independent study-by-cell-model components and attainable p-values) of screen collections. Version 1.1.0 adds, in paper_sase/, the code and derived data for the selection-aware shrinkage estimator (SASE-T and SASE-P) and the analyses of the manuscript 'Machine-learning model selection when the sampling unit is the experiment'. Version 1.2.0 adds, in paper_sase_compstat/, the stand-alone SASE implementation (sase_cli.py), the nine-estimator simulation, the LCDB 1.0 OpenML benchmark, the robustness study and the ten real multi-site tasks of the manuscript 'SASE: A Selection-Aware Shrinkage Estimator for Model-Selection Bias When Machine-Learning Configurations Are Compared on Few Experiments' (Computational Statistics submission).",
   "license": "MIT",
   "keywords": [
     "synthetic lethality",
@@ -24,5 +24,6 @@
       "affiliation": "Aditya BioNova Analytics",
       "orcid": "0000-0001-6593-825X"
     }
-  ]
+  ],
+  "version": "1.2.0"
 }
